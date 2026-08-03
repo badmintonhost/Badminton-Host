@@ -1,0 +1,7 @@
+{
+  "name": "badminton-host",
+  "compatibility_date": "2026-08-03",
+  "assets": {
+    "directory": "./public"
+  }
+}
